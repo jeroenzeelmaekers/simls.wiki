@@ -30,7 +30,7 @@ or
 simls start -android
 ```
 
-## List
+# List
 
 ```shell
 simls list
