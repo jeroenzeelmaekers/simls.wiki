@@ -2,7 +2,7 @@
 
 # Simls
 
-iOS simulator and Android emulator device manager for the cli.
+**iOS simulator** and **Android emulator** manager for the cli.
 
 ![Downloads][downloads-badge]
 
