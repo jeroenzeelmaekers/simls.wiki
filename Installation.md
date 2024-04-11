@@ -11,7 +11,7 @@ brew install xcodes
 ```
 
 ## Android
-Before utilizing the CLI tool for managing Android emulators, ensure that you have Android Studio installed on your system. Additionally, you'll need to have the cmdline-tools package installed within Android Studio. To successfully interact with the Android emulator via the command line, it's crucial to configure the PATH environment variable to include the bin directory of the cmdline-tools package. You can achieve this by executing the following command:
+Before utilizing the CLI tool for managing Android emulators, ensure that you have Android Studio installed on your system. Additionally, you'll need to have the `cmdline-tools` package installed within Android Studio. To successfully interact with the Android emulator via the command line, it's crucial to configure the PATH environment variable to include the bin directory of the `cmdline-tools` package. You can achieve this by executing the following command:
 
 ```bash
 export PATH=$PATH:$ANDROID_HOME/cmdline-tools/latest/bin
